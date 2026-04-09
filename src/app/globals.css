@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  
+  --color-stone-50: #fafaf9;
+  --color-stone-100: #f5f5f4;
+  --color-stone-200: #e7e5e4;
+  --color-stone-300: #d6d3d1;
+  --color-stone-400: #a8a29e;
+  --color-stone-500: #78716c;
+  --color-stone-600: #57534e;
+  --color-stone-700: #44403c;
+  --color-stone-800: #292524;
+  --color-stone-900: #1c1917;
+
+  --color-brand-50: #f4f6f8;
+  --color-brand-100: #e3e8ee;
+  --color-brand-200: #cdd8e4;
+  --color-brand-300: #abc2d5;
+  --color-brand-400: #82a5c2;
+  --color-brand-500: #628ab0;
+  --color-brand-600: #4d6f92;
+  --color-brand-700: #405a78;
+  --color-brand-800: #354b63;
+  --color-brand-900: #2f3f52;
+}
+
+body {
+  background-color: var(--color-stone-50);
+  background-image: radial-gradient(var(--color-stone-200) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-xl border border-white/40 shadow-lg;
+  }
+}
